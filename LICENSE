@@ -1,21 +1,40 @@
-MIT License
+AEROVEX PROPRIETARY SOFTWARE LICENSE
+Copyright (c) 2026 Larvance (Aerovex). All rights reserved.
 
-Copyright (c) 2026 AEROVEX
+NOTICE: THIS SOFTWARE, INCLUDING ALL SOURCE CODE, OBJECT CODE, COMPILED
+BINARIES, ALGORITHMS, DATA SCHEMAS, MODELS, AND ACCOMPANYING DOCUMENTATION
+(COLLECTIVELY, THE "SOFTWARE"), IS CONFIDENTIAL AND PROPRIETARY INTELLECTUAL
+PROPERTY PROTECTED UNDER TURKISH LAW NO. 5846 ON INTELLECTUAL AND ARTISTIC
+WORKS (FSEK), THE BERNE CONVENTION, AND APPLICABLE INTERNATIONAL COPYRIGHT,
+TRADE SECRET, AND INTELLECTUAL PROPERTY LAWS.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. NO LICENSE GRANTED WITHOUT WRITTEN AGREEMENT.
+   No license or right of any kind — express, implied, by estoppel, or
+   otherwise — is granted to use, copy, modify, merge, publish, distribute,
+   sublicense, sell, or create derivative works of the Software, in whole or
+   in part, except as expressly authorized in a valid written Commercial
+   License Agreement, End User License Agreement (EULA), or Master Services
+   Agreement (MSA) executed by or on behalf of Larvance / Aerovex.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. RESTRICTIONS.
+   Unless expressly permitted by an applicable written agreement or mandatory
+   applicable law, you may not: (a) copy, reproduce, redistribute, disclose,
+   or make the Software available to any third party; (b) reverse engineer,
+   decompile, disassemble, or attempt to derive source code from compiled
+   binaries; or (c) remove, obscure, or alter any copyright, trademark, or
+   proprietary rights notices contained in the Software.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+3. THIRD-PARTY AND OPEN-SOURCE COMPONENTS.
+   The Software may incorporate or link against third-party open-source
+   software components that are governed by their own respective license terms.
+   Nothing in this License restricts any rights granted to you under the
+   applicable licenses of those third-party components. Required attributions,
+   copyright notices, and license texts for third-party components are
+   provided in the accompanying THIRD_PARTY_NOTICES.txt and/or NOTICE file.
+
+4. RESERVATION OF RIGHTS.
+   All title, ownership rights, and intellectual property rights in and to the
+   Software remain solely and exclusively with Larvance / Aerovex (and its
+   corporate successors upon assignment).
+
+For commercial licensing inquiries, contact: legal@aerovex.net
